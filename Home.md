@@ -1,4 +1,4 @@
-# A collection of basic JavaFX application examples and controls
+# JavaFX application examples and controls
 
 ## Basic JavaFX Examples
 
