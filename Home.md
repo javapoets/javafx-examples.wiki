@@ -2,7 +2,7 @@
 
 ## Basic JavaFX Examples
 
-* [BasicJavafxModalApplication](../blob/master/BasicJavafxModalApplication)
-* [BasicJavafxModalApplication.java](../blob/master/BasicJavafxModalApplication/src/main/java/javapoets/javafx/BasicJavafxModalApplication.java)
+* [BasicJavafxApplicationWithModalWindow](../blob/master/BasicJavafxApplicationWithModalWindow)
+* [BasicJavafxApplicationWithModalWindow.java](../blob/master/BasicJavafxApplicationWithModalWindow/src/main/java/javapoets/javafx/BasicJavafxApplicationWithModalWindow.java)
 
 [LICENSE](../blob/master/LICENSE)
